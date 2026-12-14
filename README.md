@@ -1,5 +1,11 @@
 # Codex&GPT桌宠数据中心 | 你桌面的龙娘小助手
 
+> **这是 zhaozhaoqiyuan 的公开 Fork。** 保留原作者的程序、龙娘形象与来源说明，新增与本人当前设置一致的“自由漫游配置”。原程序和人物素材仍使用上游发布入口；下方 v1.11.0 等程序版本说明均为上游内容。
+>
+> **[下载自由漫游配置包](https://github.com/zhaozhaoqiyuan/codex-bailong-desktop-pet/releases/download/preset-v0.1.0/bailong-free-roam-preset-0.1.0.zip)** · **[配置使用说明](personal-preset/README.md)** · [原作者仓库](https://github.com/Wunsch2048/codex-bailong-desktop-pet)
+>
+> 全屏自由走动、始终置顶、视频不避让、Codex 最小化不隐藏、关闭贴边隐藏，并开启随机动作与台词。已安装原版的用户解压配置包后双击 `apply.cmd`，自动备份并合并设置。新用户先从下方入口安装原版并在素材页启用龙娘动画。
+
 在桌面查看 Codex 任务状态、完成提醒、账户额度和 Token 用量，也可以让白龙陪你一起工作。支持仅卡片使用，人物动画按需下载。
 
 **[Windows 首次安装](https://github.com/Wunsch2048/codex-bailong-desktop-pet/releases/download/v1.11.0/bailong-desktop-pet-1.11.0-setup.exe)** | **[程序更新](https://github.com/Wunsch2048/codex-bailong-desktop-pet/releases/latest)** | [Linux 预览版](#linux--niri--kde) | [macOS 社区版](#macos)
